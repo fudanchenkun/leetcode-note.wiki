@@ -1,0 +1,1 @@
+like the problems of 3sum or 4sum
